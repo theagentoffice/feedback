@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://theagentoffice.app">
+    <img src="https://theagentoffice.app/logo.png" alt="The Agent Office logo" width="120" height="120" />
+  </a>
+</p>
+
 # The Agent Office: feedback
 
 This is where you report bugs, request features and ask questions about [The Agent Office](https://theagentoffice.app).
